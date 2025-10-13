@@ -1,0 +1,93 @@
+# ignore hidden files
+.*
+!.gitlab-ci.yml
+!.gitattributes
+!.gitignore
+!.cppcheck
+
+# ignore latex build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex
+*.synctex.gz
+*.toc
+*.lol
+*.lof
+*.lot
+*.pygtex
+*.pygstyle
+
+# xelatex build files
+*.xdv
+
+# ignore output pdf
+*.pdf
+
+# dont ignore figures and logos
+!figures/*.pdf
+!doc/qr_guide/titlepage/logos/*.pdf
+
+# skip MacOS system data
+*.DS_Store
+*.dSYM
+
+# skip VIM editor files
+*.swp
+*.swo
+
+# ignore TikzEdt helper files
+*.preview.tex
+*.preview.pdf
+*.preview_BB.txt
+
+# ignore Latexian (MacOS) helper files
+*LatexianTemp*
+
+# ignore eps plots from MATLAB export
+*.eps
+
+# dont ignore actual plots in PDF format
+!figures/plots/*.pdf
+
+# ignore nomenclature files
+*.ilg
+*.nlo
+*.nls
+
+# ignore breamer helper files
+*.nav
+*.snm
+*.vrb
+
+# don't ignore presentation pdf figures
+!figures/pres/*.pdf
+
+# ignore python cache files
+*.pyc
+
+# ignore build
+build
+build*/*
+*.mod
+*.o
+*.exe
+*.dat
+
+# ignore work in progress files
+.wip/*
+
+# ignore vs code configuration
+*/.vscode/*
+.vscode/*
+*/ignored/*
+
+# ignore lexer / scanner files
+*.tab.h
+*.tab.c
+*.yy.c
+
