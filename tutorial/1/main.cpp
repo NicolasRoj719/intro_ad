@@ -1,7 +1,7 @@
 // ************************************************************************** //
 //       Introduction to Algorithmic Differentiation - Tutorial 1             //
 //                                                                            //
-//                   Getting Started & Essential Linear Algebra               //
+//                   Essential Linear Algebra & Calculus                      //
 //                                                                            //
 // Copyright (C) 2024 Software and Tools for Computational Engineering (STCE) //
 //               RWTH Aachen University - www.stce.rwth-aachen.de             //
